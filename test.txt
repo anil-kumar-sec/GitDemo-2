@@ -1,2 +1,6 @@
 "This is first git demo file" 
+<<<<<<< HEAD
 
+=======
+adding this line in git feature1 branch and will commit and merge with main branch.
+>>>>>>> feature1
