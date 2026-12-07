@@ -1,0 +1,25 @@
+pipeline:
+  id: pipeline_anil_kumar_sec_GitDemo_2_build_e157
+  name: pipeline_anil_kumar_sec_GitDemo_2_build_e157
+  stages:
+    - name: Verify
+      id: verify
+      runtime: cloud
+      platform:
+        os: linux
+        arch: amd64
+      clone:
+        enabled: true
+      cache:
+        enabled: true
+      steps:
+        - name: Verify Checkout
+          id: verify_checkout
+          run:
+            shell: bash
+            script: |-
+              echo "Repository checked out successfully"
+              ls -la
+              cat test.txt
+  tags:
+    onboarding: "true"
